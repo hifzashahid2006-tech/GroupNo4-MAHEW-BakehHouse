@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu & Treats | Mahew Bakehouse</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        .menu-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            background-color: rgba(255, 255, 255, 0.85);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(229, 164, 169, 0.1);
+        }
+        .menu-table th {
+            background-color: var(--baby-pink);
+            color: var(--berry-dark);
+            font-weight: 700;
+            padding: 15px;
+            text-align: left;
+        }
+        .menu-table td {
+            padding: 15px;
+            border-bottom: 1px dashed var(--baby-pink);
+            color: var(--berry-dark);
+        }
+        .menu-table tr:last-child td {
+            border-bottom: none;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 25px;
+        }
+        .gallery-img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            border: 2px solid var(--white);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            transition: transform 0.2s ease;
+        }
+        .gallery-img:hover {
+            transform: scale(1.03);
+        }
+
+        /* Stacks cards vertically inside a single grid block beside the sticker */
+        .cards-vertical-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 20px; /* Adjust spacing between front and back cards */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-wave-bar"></div>
+
+    <header>
+        <div class="header-container">
+            <div class="logo-wrapper">
+                <img src="images/logo.jpeg.jpeg" alt="Mahew Bakehouse Logo" class="brand-logo">
+            </div>
+            <div class="brand-titles">
+                <h1>Mahew Bakehouse</h1>
+                <p class="tagline">✦ Where Sweetness Meets Bloom ✦</p>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">Our Story</a></li>
+                <li><a href="services.html" class="active">Menu & Treats</a></li>
+                <li><a href="contact.html">Find Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Pricing Table Section -->
+        <section class="hero-showcase" style="text-align: left; padding: 40px 30px;">
+            <h2 style="text-align: center; margin-bottom: 15px;">Products & Services Catalog</h2>
+            <p style="text-align: center; margin-bottom: 20px;">Explore our signature sweet selections and floral pairings curated for your special moments.</p>
+            
+            <table class="menu-table">
+                <thead>
+                    <tr>
+                        <th>Product / Service</th>
+                        <th>Description</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Mahew Special Cupcake</strong></td>
+                        <td>Gourmet creamy cheesecake layer sitting on a buttery crust.</td>
+                        <td>Rs. 799</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Gourmet Cupcakes Box</strong></td>
+                        <td>4 fresh cupcakes with cream frosting. Includes a free Red Rose!</td>
+                        <td>Rs. 850</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Creamy Cinnamon Roll</strong></td>
+                        <td>Warm cinnamon rolls drizzled with smooth, rich fudge frosting.</td>
+                        <td>Rs. 499</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Strawberry Shortcake</strong></td>
+                        <td>Soft sponge layers stacked with fresh cream and hand-cut local berries.</td>
+                        <td>Rs. 699</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Choco Crisp Cookies</strong></td>
+                        <td>Crisp edges with a soft chocolate center. Enjoyed beautifully with coffee.</td>
+                        <td>Rs. 750</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Lotus Cheesecake</strong></td>
+                        <td>Velvety cocoa base topped with smooth cookie butter layers.</td>
+                        <td>Rs. 599</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Fresh Blooms Bouquet</strong></td>
+                        <td>A custom arranged bouquet of fresh flowers wrapped in pastel papers.</td>
+                        <td>Rs. 799</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Canva Design Gallery Section -->
+        <section class="hero-showcase" style="padding: 40px 30px; margin-bottom: 0;">
+            <h2>✦ Our Canva Design Assets ✦</h2>
+            <p style="margin-bottom: 25px;">Take a look through our creative portfolio elements crafted in Canva.</p>
+            
+            <div class="gallery-grid">
+                <div>
+                    <img src="images/social-post.png" alt="Social Media Post" class="gallery-img">
+                    <p style="font-size:0.8rem; font-weight:700; margin-top:8px;">Social Media Post</p>
+                </div>
+                <div>
+                    <img src="images/grand-opening.png" alt="Grand Opening Poster" class="gallery-img">
+                    <p style="font-size:0.8rem; font-weight:700; margin-top:8px;">Brand Poster</p>
+                </div>
+                <div>
+                    <img src="images/grand-sale-flyer.jpeg" alt="Grand Sale Flyer" class="gallery-img">
+                    <p style="font-size:0.8rem; font-weight:700; margin-top:8px;">Marketing Flyer</p>
+                </div>
+                <div>
+                    <img src="images/menu.jpeg" alt="Watercolor Brochure" class="gallery-img">
+                    <p style="font-size:0.8rem; font-weight:700; margin-top:8px;">Brochure Menu</p>
+                </div>
+                <div>
+                    <img src="images/thankyou-badge.jpeg" alt="Sticker Badge 1" class="gallery-img">
+                    <p style="font-size:0.8rem; font-weight:700; margin-top:8px;">Sticker Design A</p>
+                </div>
+                <div>
+                    <img src="images/minimal-sticker.jpeg" alt="Sticker Badge 2" class="gallery-img">
+                    <p style="font-size:0.8rem; font-weight:700; margin-top:8px;">Sticker Design B</p>
+                </div>
+                <div>
+                    <img src="images/classic-stamp.jpeg" alt="Sticker Badge 3" class="gallery-img">
+                    <p style="font-size:0.8rem; font-weight:700; margin-top:8px;">Sticker Design C</p>
+                </div>
+
+                <!-- VERTICAL PILE SITTING IN THE CELL DIRECTLY BESIDE THE CUPCAKE STICKER -->
+                <div class="cards-vertical-stack">
+                    <div>
+                        <img src="images/business-card1.jpeg" alt="Business Card Front" class="gallery-img">
+                        <p style="font-size:0.8rem; font-weight:700; margin-top:8px;">Business Card (Front)</p>
+                    </div>
+                    <div>
+                        <img src="images/business-card2.jpeg" alt="Business Card Back" class="gallery-img">
+                        <p style="font-size:0.8rem; font-weight:700; margin-top:8px;">Business Card (Back)</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p class="footer-brand">Mahew Bakehouse & Patisserie</p>
+            <p class="footer-subtext">Handcrafted sweetness served daily in Lahore</p>
+            <div class="footer-divider"></div>
+            <p class="copyright">&copy; 2026 All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
