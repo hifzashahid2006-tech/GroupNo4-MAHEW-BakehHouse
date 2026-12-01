@@ -1,0 +1,293 @@
+/* --- Fine Coquette Pastel Color Palette Variables --- */
+:root {
+    --bg-cream: #FFFDFB;          /* Soft warm milk tone */
+    --baby-pink: #F8D7DF;         /* Your primary aesthetic pink */
+    --rose-ribbon: #E5A4A9;       /* Medium rose ribbon contrast color */
+    --berry-dark: #7A4E51;        /* Deep cozy brown-berry text color */
+    --white: #FFFFFF;
+    --radius-cute: 24px;          /* Perfectly pillowed rounded edges */
+    --glass-card: rgba(255, 255, 255, 0.93);
+    --shadow-soft: 0 10px 30px rgba(229, 164, 169, 0.2);
+}
+
+/* --- Global Reset & Background Architecture --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Quicksand', 'Arial', sans-serif;
+    /* Internet-linked full screen floral house storefront background image fallback */
+    background: linear-gradient(rgba(255, 253, 251, 0.82), rgba(255, 253, 251, 0.82)), 
+                url('../images/background image.png.png') no-repeat center center fixed;
+    background-size: cover;
+    color: var(--berry-dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* --- Elegant Header Layout with Custom Background Artwork --- */
+header {
+    background:  
+                url('../images/background image.png.png') no-repeat center center;
+    background-size: cover;
+    padding: 35px 20px 40px 20px;
+    text-align: center;
+    border-bottom: 4px dotted var(--baby-pink);
+}
+
+.top-wave-bar {
+    height: 8px;
+    background: linear-gradient(90deg, var(--baby-pink), var(--rose-ribbon), var(--baby-pink));
+}
+
+/* --- Shared Elegant Header Layout --- */
+header {
+    background-color: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(8px);
+    padding-top: 35px;
+    text-align: center;
+    border-bottom: 4px dotted var(--baby-pink);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Fallback Logo Frame Container */
+.logo-wrapper {
+    background-color: var(--baby-pink);
+    padding: 10px;
+    border-radius: 50%;
+    display: inline-block;
+    border: 2px dashed var(--white);
+    box-shadow: 0 6px 15px rgba(248, 215, 223, 0.5);
+}
+
+.brand-logo {
+    height: 110px;
+    width: 110px;
+    object-fit: cover;
+    border-radius: 50%;
+    background-color: var(--white);
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.logo-wrapper:hover .brand-logo {
+    transform: scale(1.06) rotate(-3deg);
+}
+
+.brand-titles h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 2.7rem;
+    color: var(--rose-ribbon);
+    font-weight: 700;
+}
+
+.tagline {
+    font-size: 0.85rem;
+    color: var(--berry-dark);
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-top: 5px;
+}
+
+/* --- Global Ribbon Navigation Links Bar --- */
+nav {
+    background-color: var(--baby-pink);
+    margin-top: 30px;
+    padding: 6px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+nav ul li a {
+    display: block;
+    color: var(--berry-dark);
+    text-decoration: none;
+    padding: 10px 25px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    background-color: var(--white);
+    color: var(--rose-ribbon);
+    box-shadow: 0 4px 10px rgba(229, 164, 169, 0.2);
+}
+
+/* --- Structure Content Grid Layouts --- */
+main {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.hero-showcase {
+    text-align: center;
+    background-color: var(--glass-card);
+    backdrop-filter: blur(6px);
+    border: 3px solid var(--baby-pink);
+    border-radius: var(--radius-cute);
+    padding: 55px 35px;
+    box-shadow: var(--shadow-soft);
+    margin-bottom: 50px;
+}
+
+.hero-showcase h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: var(--rose-ribbon);
+    margin-bottom: 18px;
+}
+
+.hero-intro {
+    max-width: 780px;
+    margin: 0 auto 30px auto;
+    font-size: 1.1rem;
+}
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* Premium Pill Components Buttons */
+.btn {
+    display: inline-block;
+    padding: 13px 35px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background-color: var(--rose-ribbon);
+    color: var(--white);
+    box-shadow: 0 4px 12px rgba(229, 164, 169, 0.3);
+}
+
+.btn-primary:hover {
+    background-color: #d39196;
+}
+
+.btn-secondary {
+    background-color: var(--white);
+    color: var(--rose-ribbon);
+    border: 2px solid var(--baby-pink);
+}
+
+.btn-secondary:hover {
+    background-color: #FFF9FA;
+}
+
+/* Flexible Dashboard Feature Layout Grid */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.feature-card {
+    background-color: var(--glass-card);
+    backdrop-filter: blur(6px);
+    border: 2px solid var(--baby-pink);
+    border-radius: var(--radius-cute);
+    padding: 40px 25px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(248, 215, 223, 0.15);
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--rose-ribbon);
+    box-shadow: 0 12px 25px rgba(229, 164, 169, 0.25);
+}
+
+.card-badge {
+    display: inline-block;
+    background-color: var(--baby-pink);
+    color: var(--berry-dark);
+    font-weight: 700;
+    font-size: 0.8rem;
+    padding: 6px 16px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.feature-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--rose-ribbon);
+    font-size: 1.45rem;
+    margin-bottom: 12px;
+}
+
+/* --- Clean Global Footer System --- */
+footer {
+    background-color: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(8px);
+    border-top: 4px dotted var(--baby-pink);
+    padding: 45px 20px;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.footer-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    color: var(--rose-ribbon);
+    font-weight: 700;
+}
+
+.footer-subtext {
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    margin-top: 5px;
+}
+
+.footer-divider {
+    width: 65px;
+    height: 2px;
+    background-color: var(--baby-pink);
+    margin: 18px auto;
+}
+
+.copyright {
+    font-size: 0.8rem;
+    color: #9c8b8d;
+}
+
+/* --- Responsive Layout Optimization Handling --- */
+@media (max-width: 768px) {
+    nav ul { flex-direction: column; gap: 4px; padding: 5px 0; }
+    nav ul li a { text-align: center; padding: 10px; }
+    .hero-actions { flex-direction: column; }
+    .brand-titles h1 { font-size: 2.1rem; }
+}
