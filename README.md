@@ -1,5 +1,5 @@
-# GroupNo4-MAHWA-BakehHouse
-# Business Name: MAHWA BakeHouse
+# GroupNo4-MAHEW-BakehHouse
+# Business Name: MAHEW BakeHouse
 
 ## Short Description
 🌸 Business Concept
